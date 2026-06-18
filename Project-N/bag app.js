@@ -82,7 +82,8 @@ const products = [
 
 let choosenProduct = products[0];  
 let selectedColor = choosenProduct.colors[0].code;  
-  
+choosenProduct.description = "The company itself is a great company to pursue the impal adipisicing of the company. Others must be assumed of pain I will open something with pain and wisdom.";
+
 const currentProductImg = document.querySelector(".productImg");  
 const currentProductTitle = document.querySelector(".productTitle");  
 const currentProductPrice = document.querySelector(".productPrice");  
@@ -103,7 +104,7 @@ menuItems.forEach((item, index) => {
    currentProductTitle.textContent = choosenProduct.title;  
    currentProductPrice.textContent = "Rs" + choosenProduct.price;  
    currentProductImg.src = choosenProduct.colors[0].img;  
-   productDesc.textContent = choosenProduct.description;  
+   productDesc.textContent = choosenProduct.description || "Durable and stylish bag designed for all your needs.";
   
    //assing new colors  
    currentProductColors.forEach((color, index) => {  
