@@ -88,7 +88,8 @@ const products = [
 let choosenProduct = products[0];  
 let selectedColor = choosenProduct.colors[0].code;
 let selectedSize = choosenProduct.sizes[0];   
-  
+choosenProduct.description = "The company itself is a great company to pursue the impal adipisicing of the company. Others must be assumed of pain I will open something with pain and wisdom.";
+
 const currentProductImg = document.querySelector(".productImg");  
 const currentProductTitle = document.querySelector(".productTitle");  
 const currentProductPrice = document.querySelector(".productPrice");  
@@ -109,8 +110,7 @@ menuItems.forEach((item, index) => {
    currentProductTitle.textContent = choosenProduct.title;  
    currentProductPrice.textContent = "Rs" + choosenProduct.price;  
    currentProductImg.src = choosenProduct.colors[0].img;  
-   productDesc.textContent = choosenProduct.description;
-   currentProductSizes.textContent=choosenProduct.size;  
+   productDesc.textContent = choosenProduct.description || "High quality athletic footwear designed for comfort and performance.";
   
    //assing new colors  
    currentProductColors.forEach((color, index) => {  
@@ -134,6 +134,7 @@ currentProductSizes.forEach((size, index) => {
    });  
    size.style.backgroundColor = "black";  
    size.style.color = "white";  
+   selectedSize = size.textContent;
   });  
 });  
   
