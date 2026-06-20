@@ -1,106 +1,68 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin Login</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            margin: 0;
-            padding: 0;
-        }
-		.header
-		{  
-			background-color: #f0f0f0;  
-			padding: 10px;  
-			display: flex;  
-			align-items: center;  
-			justify-content: space-between;  
-		}
-        .navbar a
-		{  
-			color: #333;  
-			text-decoration: none;  
-			margin-right: 20px;  
-		}  
-		  
-		.navbar a:hover
-		{  
-			color: #666;  
-		}
-        .container {
-            width: 300px;
-            margin: 100px auto;
-            padding: 20px;
-            background: white;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
-        }
-        input[type="text"], input[type="password"] 
-        {
-            width: 100%;
-            padding: 10px,10px;
-            margin: 10px 0;
-            border: 1px solid #ccc;
-        }
-        button {
-            width: 100%;
-            padding: 10px;
-            background-color: #5cb85c;
-            color: white;
-            border: none;
-            cursor: pointer;
-        }
-        button:hover {
-            background-color: #4cae4c;
-        }
-        .img
-        {
-            height: 200px;
-            width: 200px;
-            border-radius:50%;
-        }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700;900&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Admin Access | Nike Hub</title>
 </head>
-<body>
 
-    <div class="header">  
-        <img  src="nike hub.png" alt="Logo" class="img">  
-      
-    <!-- Navigation bar -->  
-    <div class="navbar">  
-        <a href="Main.html">Home</a>  
-        <a href="https://agreementservice.svs.nike.com/in/en_gb/rest/agreement?agreementType=privacyPolicy&uxId=com.nike.unite&country=IN&language=en&requestType=redirect">About</a>  
-        <a href="https://www.nike.com/in/help/#contact">Contact</a>  
-    </div>  
-</div>
+<body style="background-color: var(--bg-light);">
+    <header class="header">
+        <div class="logo">
+            <a href="Main.html"><img src="nike.png" alt="Nike Hub" style="height: 40px;"></a>
+        </div>
+        <nav class="navbar">
+            <a href="Main.html">Home</a>
+            <a href="About.html">About</a>
+        </nav>
+    </header>
 
-<div class="container">
-    <h2>Login</h2>
-    <input type="text" id="username" placeholder="Username">
-    <input type="password" id="password" placeholder="Password">
-    <button onclick="checkCredentials()">Login</button>
-    <p id="message"></p>
-</div>
+    <div style="display: flex; align-items: center; justify-content: center; min-height: calc(100vh - 100px); padding: 20px;">
+        <div style="width: 100%; max-width: 400px; background: white; padding: 40px; border-radius: 10px; box-shadow: var(--shadow);">
+            <div style="text-align: center; margin-bottom: 30px;">
+                <img src="nike.png" alt="Nike" style="width: 60px; margin-bottom: 20px; opacity: 0.1;">
+                <h1 style="font-weight: 900; margin: 0;">Admin Login</h1>
+            </div>
 
-<script>
-    function checkCredentials() {
-        const username = document.getElementById('username').value;
-        const password = document.getElementById('password').value;
-        const message = document.getElementById('message');
+            <div style="margin-bottom: 20px;">
+                <label for="username" style="display: block; margin-bottom: 8px; font-weight: 700; font-size: 14px;">Username</label>
+                <input type="text" id="username" placeholder="Username" class="payInput" style="margin: 0;">
+            </div>
 
-        if (username === "Project" && password === "Members") {
-            message.textContent = "Login successful!";
-            message.style.color = "green";
-            window.location.href = 'print.php';
-            
-        } else {
-            message.textContent = "Invalid credentials. Please try again.";
-            message.style.color = "red";
+            <div style="margin-bottom: 30px;">
+                <label for="password" style="display: block; margin-bottom: 8px; font-weight: 700; font-size: 14px;">Password</label>
+                <input type="password" id="password" placeholder="Password" class="payInput" style="margin: 0;">
+            </div>
+
+            <button onclick="checkCredentials()" class="payButton" style="margin-top: 0;">Access Dashboard</button>
+            <p id="message" style="text-align: center; margin-top: 20px; font-size: 14px; font-weight: 600; min-height: 20px;"></p>
+        </div>
+    </div>
+
+    <script>
+        function checkCredentials() {
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+            const message = document.getElementById('message');
+
+            if (username === "Project" && password === "Members") {
+                message.textContent = "Login successful!";
+                message.style.color = "#4CAF50";
+                setTimeout(() => {
+                    window.location.href = 'print.php';
+                }, 1000);
+            } else {
+                message.textContent = "Invalid credentials. Please try again.";
+                message.style.color = "var(--accent-color)";
+            }
         }
-    }
-</script>
-
+    </script>
 </body>
+
 </html>

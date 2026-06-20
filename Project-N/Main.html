@@ -1,75 +1,76 @@
-<!DOCTYPE html>  
-<html>  
-<head>  
-	<title>Mainpage</title>  
-    <link rel="stylesheet" href="mainp.css"> 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nike Hub - Set The Trend</title>
     <link rel="stylesheet" href="style.css">
-</head>  
-<body>  
-    
-	<!-- Header container -->  
-	<div class="header">  
-		<!-- Logo -->  
-		<div class="logo">  
-			<img src="nike hub.png" alt="Logo" class="img">
-		</div>  
-		  
-		<!-- Navigation bar -->  
-		<div class="navbar">  
-			<a href="hhhh.html">Admin</a>  
-			<a href="About.html">About</a>
-			<a href="https://www.nike.com/in/help/#contact">Contact</a>  
-		</div>  
-	</div> 
-    <div class="cont">
-        <img src="nike hub.png" alt="Brand" class="lo">
-        <div class="text">
-            <h1>Set The Trend or Wear the Trend</h1>
-            <p>Be the Trend Setter or Set the Trend<br></p>
-            <p>Nike Hub is a popular e-commerce platform that offers a wide range of athletic apparel & footwear.<br><b>Known for its iconic brand and commitment to performance.</b><br> Nike Hub provides a seamless online shopping experience for athletes and fitness enthusiasts.<br></p>
-            <br><br><br>
-            <span style="padding-right: 70px;"><p><b>Click On the Images For Shopping</b></p></span>
-        </div>
-    </div>
-    <script>
-        function navigateToPage(url) {
-            window.location.href = url;
-        }
-    </script>
-    <div class="gallery">
-        <div class="galleryItem">
-            <h1 class="galleryTitle">Be Yourself!</h1>
-            <img decoding="async" onclick="navigateToPage('shoes.html')" src="shoe.png"
-                alt="" class="galleryImg">
-        </div>
-        <div class="galleryItem">
-            <img decoding="async" onclick="navigateToPage('bag.html')" src="2.png"
-                alt="" class="galleryImg">
-            <h1 class="galleryTitle">This is the First Day of Your New Life</h1>
-        </div>
-        <div class="galleryItem">
-            <h1 class="galleryTitle">Just Do it!</h1>
-            <img decoding="async" onclick="navigateToPage('Bats index.html')" src="Heaven On Earth.png"
-                alt="" class="galleryImg">
-        </div>
-    </div>
-    <div class="newSeason">
-        <div class="nsItem">
-            <img decoding="async" onclick="navigateToPage('sportswear.html')" src="shirt.png"
-                alt="" class="nsImg">
-        </div>
-        <div class="nsItem">
-            <h3 class="nsTitleSm">NEW ARRIVALS</h3>
-            <h1 class="nsTitle">New Season</h1>
-            <h1 class="nsTitle">New Collection</h1>
-            <a href="#nav">
-                <button class="nsButton">CHOOSE YOUR STYLE</button>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header container -->
+    <header class="header">
+        <!-- Logo -->
+        <div class="logo">
+            <a href="Main.html">
+                <img src="nike hub.png" alt="Nike Hub Logo">
             </a>
         </div>
-        <div class="nsItem">
-            <img decoding="async"  onclick="navigateToPage('access.html')" src="shirt.png" alt="" class="nsImg">
-        </div>
-    </div>
+
+        <!-- Navigation bar -->
+        <nav class="navbar">
+            <a href="hhhh.html">Admin</a>
+            <a href="About.html">About</a>
+            <a href="https://www.nike.com/in/help/#contact" target="_blank">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="cont">
+            <img src="nike hub.png" alt="Brand Logo" class="lo">
+            <div class="text">
+                <h1>Set The Trend or Wear the Trend</h1>
+                <p>Be the Trend Setter or Set the Trend</p>
+                <p>Nike Hub is a popular e-commerce platform that offers a wide range of athletic apparel & footwear. Known for its iconic brand and commitment to performance, Nike Hub provides a seamless online shopping experience for athletes and fitness enthusiasts.</p>
+                <p><strong>Click On the Images For Shopping</strong></p>
+            </div>
+        </section>
+
+        <!-- Product Gallery -->
+        <section class="gallery" id="gallery">
+            <div class="galleryItem">
+                <img decoding="async" onclick="navigateToPage('shoes.html')" src="shoe.png" alt="Shoes" class="galleryImg" id="shoes-link">
+                <h1 class="galleryTitle">Be Yourself!</h1>
+            </div>
+            <div class="galleryItem">
+                <img decoding="async" onclick="navigateToPage('bag.html')" src="2.png" alt="Bags" class="galleryImg">
+                <h1 class="galleryTitle">First Day of Your New Life</h1>
+            </div>
+            <div class="galleryItem">
+                <img decoding="async" onclick="navigateToPage('Bats index.html')" src="Heaven On Earth.png" alt="Bats" class="galleryImg">
+                <h1 class="galleryTitle">Just Do It!</h1>
+            </div>
+        </section>
+
+        <!-- New Season Section -->
+        <section class="newSeason">
+            <div class="nsItem">
+                <img decoding="async" onclick="navigateToPage('sportswear.html')" src="shirt.png" alt="New Arrival" class="nsImg">
+            </div>
+            <div class="nsItem">
+                <h3 class="nsTitleSm">NEW ARRIVALS</h3>
+                <h1 class="nsTitle">New Season</h1>
+                <h1 class="nsTitle">New Collection</h1>
+                <button class="nsButton" onclick="location.href='#gallery'">CHOOSE YOUR STYLE</button>
+            </div>
+            <div class="nsItem">
+                <img decoding="async" onclick="navigateToPage('access.html')" src="shirt.png" alt="Accessories" class="nsImg">
+            </div>
+        </section>
+    </main>
+
     <footer>
         <div class="footerLeft">
             <div class="footerMenu">
@@ -95,41 +96,41 @@
             <div class="footerMenu">
                 <h1 class="fMenuTitle">Products</h1>
                 <ul class="fList">
-                    <li class="fListItem">Shoes</li>
-                    <li class="fListItem">Bags</li>
-                    <li class="fListItem">Bats</li>
-                    <li class="fListItem">Accessories</li>
-                    <li class="fListItem">Hippie</li>
+                    <li class="fListItem" onclick="navigateToPage('shoes.html')">Shoes</li>
+                    <li class="fListItem" onclick="navigateToPage('bag.html')">Bags</li>
+                    <li class="fListItem" onclick="navigateToPage('Bats index.html')">Bats</li>
+                    <li class="fListItem" onclick="navigateToPage('access.html')">Accessories</li>
                 </ul>
             </div>
         </div>
         <div class="footerRight">
             <div class="footerRightMenu">
-                <h1 class="fMenuTitle">FOR ORDER CHECKING CLICK ME </h1>
-                <div class="fMail">
-                    <button id="myButton">Click me!</button>
-                    <script>
-                        document.getElementById("myButton").addEventListener("click", function()
-                        {  
-                        window.location.href = "text.html";  
-                        }); 
-                    </script>
-                </div>
+                <h1 class="fMenuTitle">ORDER CHECKING</h1>
+                <button id="orderButton" class="nsButton" style="padding: 10px 20px; border: 1px solid white; background: transparent; color: white;">Click Here</button>
             </div>
             <div class="footerRightMenu">
                 <h1 class="fMenuTitle">Follow Us</h1>
                 <div class="fIcons">
-                    <img decoding="async" src="face.jpg" alt="" class="fIcon">
-                    <img decoding="async" src="Xlogo.jpg" alt="" class="fIcon">
-                    <img decoding="async" src="ins.jpg" alt="" class="fIcon">
-                    <img decoding="async" src="wat.jpg" alt="" class="fIcon">
+                    <img decoding="async" src="face.jpg" alt="Facebook" class="fIcon">
+                    <img decoding="async" src="Xlogo.jpg" alt="X" class="fIcon">
+                    <img decoding="async" src="ins.jpg" alt="Instagram" class="fIcon">
+                    <img decoding="async" src="wat.jpg" alt="WhatsApp" class="fIcon">
                 </div>
             </div>
             <div class="footerRightMenu">
-                <span class="copyright"></span>
+                <span class="copyright">&copy; 2025 Nike Hub</span>
             </div>
         </div>
     </footer>
+
+    <script>
+        function navigateToPage(url) {
+            window.location.href = url;
+        }
+        document.getElementById("orderButton").addEventListener("click", function() {
+            window.location.href = "text.html";
+        });
+    </script>
     <script src="Mainapp.js"></script>
 </body>
 </html>

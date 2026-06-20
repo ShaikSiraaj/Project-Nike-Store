@@ -1,22 +1,45 @@
-<!DOCTYPE html>  
-<html>  
-<head>  
-  <title>Login Form</title>  
-  <link rel="stylesheet" href="ad.css">  
-</head>  
-<body>  
-  <div class="login-form">  
-   <h2>Login</h2>  
-   <form action="retrieve.php"   id="loginform">  
-    <label for="username">Username:</label>  
-    <input type="text" id="username" name="username"><br><br>  
-    <label for="password">Password:</label>  
-    <input type="password" id="password" name="password"><br><br>  
-    <input type="submit" value="Login">  
-   </form>  
-   <div id="error-message"></div>  
-  </div>  
-  
-  <script src="ad.js"></script>  
-</body>  
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700;900&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Login | Nike Hub Admin</title>
+</head>
+
+<body style="background-color: var(--bg-light);">
+    <header class="header">
+        <div class="logo">
+            <a href="Main.html"><img src="nike.png" alt="Nike Hub"></a>
+        </div>
+        <nav class="navbar">
+            <a href="Main.html">Home</a>
+            <a href="About.html">About</a>
+        </nav>
+    </header>
+
+    <div style="display: flex; align-items: center; justify-content: center; min-height: calc(100vh - 100px); padding: 20px;">
+        <div style="width: 100%; max-width: 400px; background: white; padding: 40px; border-radius: 10px; box-shadow: var(--shadow);">
+            <h1 style="text-align: center; margin-bottom: 30px; font-weight: 900;">Admin Login</h1>
+            <form action="retrieve.php" id="loginform">
+                <label for="username" style="display: block; margin-bottom: 5px; font-weight: 700; font-size: 14px;">Username</label>
+                <input type="text" id="username" name="username" class="payInput" style="margin-bottom: 20px;" required>
+
+                <label for="password" style="display: block; margin-bottom: 5px; font-weight: 700; font-size: 14px;">Password</label>
+                <input type="password" id="password" name="password" class="payInput" style="margin-bottom: 30px;" required>
+
+                <button type="submit" class="payButton" style="margin-top: 0;">Login</button>
+            </form>
+            <div id="error-message" style="color: var(--accent-color); text-align: center; margin-top: 20px; font-size: 14px;"></div>
+        </div>
+    </div>
+
+    <script src="ad.js"></script>
+</body>
+
 </html>

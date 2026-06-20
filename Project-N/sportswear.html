@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -5,18 +6,32 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500&family=Nunito&family=Palanquin+Dark:wght@500&family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="sportswear style.css">
-    <title>Sports Wear Store</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700;900&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Sports Wear Store | Nike Hub</title>
 </head>
 
 <body>
+    <header class="header">
+        <div class="logo">
+            <a href="Main.html"><img src="nike.png" alt="Nike Hub"></a>
+        </div>
+        <nav class="navbar">
+            <a href="Main.html">Home</a>
+            <a href="shoes.html">Shoes</a>
+            <a href="bag.html">Bags</a>
+            <a href="sportswear.html" style="color: var(--accent-color);">Sportswear</a>
+            <a href="access.html">Accessories</a>
+            <a href="hhhh.html">Admin</a>
+            <a href="About.html">About</a>
+        </nav>
+    </header>
+
     <nav id="nav">
         <div class="navTop">
             <div class="navItem">
-                <h2>Sports Store</h2>
-                <!-- <img decoding="async" src="./img/sneakers.png" alt=""> -->
+                <h2 style="margin:0">Sports Store</h2>
             </div>
             <div class="navItem">
                 <div class="search">
@@ -36,12 +51,13 @@
             <h3 class="menuItem">CAP</h3>
         </div>
     </nav>
+
     <div class="slider">
         <div class="sliderWrapper">
             <div class="sliderItem">
                 <img decoding="async" src="g hand.jpg" alt="" class="sliderImg" id="firsts">
-                <div class="sliderBg"></div>
-                <h1 class="sliderTitle">WRIST BAND</br> NEW</br> SEASON</h1>
+                <div class="sliderBg" style="background-color: #e283ce;"></div>
+                <h1 class="sliderTitle">WRIST BAND<br>NEW<br>SEASON</h1>
                 <h2 class="sliderPrice">Rs.1999</h2>
                 <a href="#product">
                     <button class="buyButton">BUY NOW!</button>
@@ -49,8 +65,8 @@
             </div>
             <div class="sliderItem">
                 <img decoding="async" src="knee.jpg" alt="" class="sliderImg" id="jordan">
-                <div class="sliderBg"></div>
-                <h1 class="sliderTitle">KNEE PADS</br> NEW</br> SEASON</h1>
+                <div class="sliderBg" style="background-color: rebeccapurple;"></div>
+                <h1 class="sliderTitle">KNEE PADS<br>NEW<br>SEASON</h1>
                 <h2 class="sliderPrice">Rs 1149</h2>
                 <a href="#product">
                     <button class="buyButton">BUY NOW!</button>
@@ -58,8 +74,8 @@
             </div>
             <div class="sliderItem">
                 <img decoding="async" src="blue glove.png" alt="" class="sliderImg" id="thirds">
-                <div class="sliderBg"></div>
-                <h1 class="sliderTitle">GLOVES</br> NEW</br> SEASON</h1>
+                <div class="sliderBg" style="background-color: teal;"></div>
+                <h1 class="sliderTitle">GLOVES<br>NEW<br>SEASON</h1>
                 <h2 class="sliderPrice">Rs 2100</h2>
                 <a href="#product">
                     <button class="buyButton">BUY NOW!</button>
@@ -67,8 +83,8 @@
             </div>
             <div class="sliderItem">
                 <img decoding="async" src="blue b.jpg" alt="" class="sliderImg" id="crater">
-                <div class="sliderBg"></div>
-                <h1 class="sliderTitle">BOTTLE</br> NEW</br> SEASON</h1>
+                <div class="sliderBg" style="background-color: cornflowerblue;"></div>
+                <h1 class="sliderTitle">BOTTLE<br>NEW<br>SEASON</h1>
                 <h2 class="sliderPrice">Rs 2999</h2>
                 <a href="#product">
                     <button class="buyButton">BUY NOW!</button>
@@ -76,8 +92,8 @@
             </div>
             <div class="sliderItem">
                 <img decoding="async" src="black cap.png" alt="" class="sliderImg" id="Hippe">
-                <div class="sliderBg"></div>
-                <h1 class="sliderTitle">CAPS</br> NEW</br> SEASON</h1>
+                <div class="sliderBg" style="background-color: #7c7350;"></div>
+                <h1 class="sliderTitle">CAPS<br>NEW<br>SEASON</h1>
                 <h2 class="sliderPrice">Rs 999</h2>
                 <a href="#product">
                     <button class="buyButton">BUY NOW!</button>
@@ -114,55 +130,48 @@
         <div class="productDetails">
             <h1 class="productTitle">WRIST BAND</h1>
             <h2 class="productPrice">Rs 1999</h2>
-            <p class="productDesc">
-                The company itself is a great company to pursue the impal adipisicing of the company. Others must be assumed
-                                of pain
-                                I will open something with pain and wisdom.</p>
+            <p class="productDesc">Performance-driven gear designed for athletes. Our wrist bands provide superior support and sweat absorption to keep you focused on your game.</p>
             <div class="colors">
-                <div class="color"></div>
-                <div class="color"></div>
+                <div class="color" style="background-color: black;"></div>
+                <div class="color" style="background-color: darkblue;"></div>
             </div>
             <button class="productButton">BUY NOW!</button>
         </div>
         <div class="payment">
-            <table>
-            <form action="add.php" method="post">
             <h1 class="payTitle">Personal Information</h1>
-            <label for="name" >Name and Surname</label>
-            <input type="text" name="name" placeholder="Enter Your Name" class="payInput" required>
-            <label for="pno">Phone Number</label>
-            <input type="text" name="pno" placeholder="+91 123456789" min="10" max="11" class="payInput" required>
-            <label for="order">Order</label>
-            <textarea name="order" placeholder="Enter Orders" class="Area" rows="10" cols="50" required></textarea>
-            <label for="address"><Address></Address></label>
-            <textarea name="address" placeholder="City/village-Street name/ Door no/Highlight Place/etcc.." class="Area" rows="10" cols="50" required></textarea>
-            <button class="payButton">Checkout!</button>
-            <span class="close">X</span>
+            <form action="add.php" method="post">
+                <label for="name">Name and Surname</label>
+                <input type="text" name="name" placeholder="Enter Your Name" class="payInput" required>
+                <label for="pno">Phone Number</label>
+                <input type="text" name="pno" placeholder="+91 123456789" class="payInput" required>
+                <label for="order">Order Details</label>
+                <textarea name="order" placeholder="Enter Orders" class="Area" rows="4" required></textarea>
+                <label for="address">Shipping Address</label>
+                <textarea name="address" placeholder="City, Street, Door No..." class="Area" rows="4" required></textarea>
+                <button class="payButton">Checkout!</button>
+                <span class="close">X</span>
             </form>
-            </table>
         </div>
     </div>
+
     <div class="gallery">
         <div class="galleryItem">
             <h1 class="galleryTitle">WRIST BAND</h1>
-            <img decoding="async" src="o hand.jpg"
-                alt="" class="galleryImg">
+            <img decoding="async" src="o hand.jpg" alt="" class="galleryImg">
         </div>
         <div class="galleryItem">
-            <img decoding="async" src="g ca.jpg"
-                alt="" class="galleryImg">
+            <img decoding="async" src="g ca.jpg" alt="" class="galleryImg">
             <h1 class="galleryTitle">CAP</h1>
         </div>
         <div class="galleryItem">
             <h1 class="galleryTitle">GLOVES</h1>
-            <img decoding="async" src="p.jpg"
-                alt="" class="galleryImg">
+            <img decoding="async" src="p.jpg" alt="" class="galleryImg">
         </div>
     </div>
+
     <div class="newSeason">
         <div class="nsItem">
-            <img decoding="async" src="ff.jpg"
-                alt="" class="nsImg">
+            <img decoding="async" src="ff.jpg" alt="" class="nsImg">
         </div>
         <div class="nsItem">
             <h3 class="nsTitleSm">NEW ARRIVALS</h3>
@@ -173,10 +182,10 @@
             </a>
         </div>
         <div class="nsItem">
-            <img decoding="async" src="fff.webp"
-                alt="" class="nsImg">
+            <img decoding="async" src="fff.webp" alt="" class="nsImg">
         </div>
     </div>
+
     <footer>
         <div class="footerLeft">
             <div class="footerMenu">
@@ -212,10 +221,6 @@
         </div>
         <div class="footerRight">
             <div class="footerRightMenu">
-                <h1 class="fMenuTitle">Thank You For Visting</h1>
-
-            </div>
-            <div class="footerRightMenu">
                 <h1 class="fMenuTitle">Follow Us</h1>
                 <div class="fIcons">
                     <img decoding="async" src="face.jpg" alt="" class="fIcon">
@@ -224,10 +229,8 @@
                     <img decoding="async" src="wat.jpg" alt="" class="fIcon">
                 </div>
             </div>
-		
-
             <div class="footerRightMenu">
-                <span class="copyright"></span>
+                <span class="copyright">© 2024 Nike Hub. All rights reserved.</span>
             </div>
         </div>
     </footer>

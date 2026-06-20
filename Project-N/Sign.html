@@ -1,46 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"  content="width=device-width, initial-scale=1.0">
-    <title>Login</title>
-    <link rel="stylesheet" href="sin.css">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700;900&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Login | Nike Hub</title>
 </head>
 
-<body>
-    <div class="navbar">  
-        <a href="Main.html">Home</a>  
-        <a href="#">About</a>  
-        <a href="#">Contact</a>  
-    </div> 
-    <header>
-        <h1 class="heading">Log In</h1>
-        <h3 class="title">Hello Admin</h3>
+<body style="background-color: var(--bg-light);">
+    <header class="header">
+        <div class="logo">
+            <a href="Main.html"><img src="nike.png" alt="Nike Hub"></a>
+        </div>
+        <nav class="navbar">
+            <a href="Main.html">Home</a>
+            <a href="About.html">About</a>
+            <a href="hhhh.html">Admin</a>
+        </nav>
     </header>
 
-    <!-- container div -->
-    <div class="container">
+    <div style="display: flex; align-items: center; justify-content: center; min-height: calc(100vh - 100px); padding: 20px;">
+        <div style="width: 100%; max-width: 400px; background: white; padding: 40px; border-radius: 10px; box-shadow: var(--shadow);">
+            <h1 style="text-align: center; margin-bottom: 10px; font-weight: 900;">Welcome Back</h1>
+            <p style="text-align: center; color: var(--light-text-color); margin-bottom: 30px;">Hello Admin, please log in to continue.</p>
 
-        <!-- upper button section to select
-             the login or signup form -->
-        <div class="slider"></div>
-        <div class="btn">
-            <button class="login">Login</button>
-        </div>
+            <form action="retrieve.php" id="loginForm" onsubmit="return validateLogin();">
+                <label for="email" style="display: block; margin-bottom: 5px; font-weight: 700; font-size: 14px;">Email Address</label>
+                <input type="email" class="payInput" placeholder="youremail@email.com" required style="margin-bottom: 20px;">
 
-        <!-- Form section that contains the
-             login and the signup form -->
-        <div class="form-section">
+                <label for="password" style="display: block; margin-bottom: 5px; font-weight: 700; font-size: 14px;">Password</label>
+                <input type="password" class="payInput" placeholder="••••••••" required style="margin-bottom: 30px;">
 
-            <!-- login form -->
-            <div class="login-box">
-                <form action="retrieve.php"  id="loginForm" onsubmit="return validateLogin();">
-                <input type="email" class="email ele" placeholder="youremail@email.com">
-                <input type="password" class="password ele" placeholder="password">
-                <button class="clkbtn">Login</button>
-            </div>
+                <button type="submit" class="payButton" style="margin-top: 0;">Login</button>
+            </form>
         </div>
     </div>
+
     <script src="inn.js"></script>
 </body>
+
 </html>

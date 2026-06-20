@@ -1,47 +1,42 @@
-<!DOCTYPE html>  
-<html lang="en">  
-<head>  
-   <meta charset="UTF-8">  
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">  
-   <title>Thank You</title>  
-   <style>  
-      body
-      {  
-        font-family: Arial, sans-serif;  
-        background-color: #f0f0f0;  
-      }  
-      .container
-      {  
-        width: 80%;  
-        margin: 40px auto;  
-        text-align: center;  
-      }  
-      .thank-you-message 
-      {  
-        font-size: 24px;  
-        font-weight: bold;  
-        margin-bottom: 20px;  
-      }  
-      .button
-      {  
-        background-color: #4CAF50;  
-        color: #fff;  
-        padding: 10px 20px;  
-        border: none;  
-        border-radius: 5px;  
-        cursor: pointer;  
-      }  
-      .button:hover 
-      {  
-        background-color: #3e8e41;  
-      }  
-   </style>  
-</head>  
-<body>  
-   <div class="container">  
-      <h1 class="thank-you-message">Thank you for your order!</h1>  
-      <p>Your order has been successfully placed. We will contact you soon to confirm the details.</p>  
-      <button class="button" onclick="window.location.href='Main.html'">Navigate to Main Page For More Shopping</button>  
-   </div>  
-</body>  
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700;900&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Thank You | Nike Hub</title>
+</head>
+
+<body style="background-color: var(--bg-light);">
+    <header class="header">
+        <div class="logo">
+            <a href="Main.html"><img src="nike.png" alt="Nike Hub"></a>
+        </div>
+        <nav class="navbar">
+            <a href="Main.html">Home</a>
+            <a href="About.html">About</a>
+        </nav>
+    </header>
+
+    <div style="display: flex; align-items: center; justify-content: center; min-height: calc(100vh - 100px); padding: 20px; text-align: center;">
+        <div style="width: 100%; max-width: 600px; background: white; padding: 60px; border-radius: 10px; box-shadow: var(--shadow);">
+            <div style="width: 80px; height: 80px; background: #4CAF50; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 30px; font-size: 40px;">✓</div>
+            <h1 style="font-weight: 900; margin-bottom: 20px;">Thank you for your order!</h1>
+            <p style="color: var(--light-text-color); font-size: 18px; line-height: 1.6; margin-bottom: 40px;">Your order has been successfully placed. We will contact you soon to confirm the details and shipping information.</p>
+            <button class="payButton" onclick="window.location.href='Main.html'" style="max-width: 300px; margin: 0 auto;">Return to Home</button>
+        </div>
+    </div>
+
+    <footer style="margin-top: auto;">
+        <div style="text-align: center; padding: 40px; background: var(--footer-bg); color: #444; font-size: 14px;">
+            © 2024 Nike Hub. All rights reserved.
+        </div>
+    </footer>
+</body>
+
 </html>
