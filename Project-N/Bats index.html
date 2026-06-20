@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -5,18 +6,32 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500&family=Nunito&family=Palanquin+Dark:wght@500&family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="bat style.css">
-    <title>Bats Store</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;700;900&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Bats Store | Nike Hub</title>
 </head>
 
 <body>
+    <header class="header">
+        <div class="logo">
+            <a href="Main.html"><img src="nike.png" alt="Nike Hub"></a>
+        </div>
+        <nav class="navbar">
+            <a href="Main.html">Home</a>
+            <a href="shoes.html">Shoes</a>
+            <a href="bag.html">Bags</a>
+            <a href="sportswear.html">Sportswear</a>
+            <a href="access.html">Accessories</a>
+            <a href="hhhh.html">Admin</a>
+            <a href="About.html">About</a>
+        </nav>
+    </header>
+
     <nav id="nav">
         <div class="navTop">
             <div class="navItem">
-                <h2>Bat Store</h2>
-                <!-- <img decoding="async" src="./img/sneakers.png" alt=""> -->
+                <h2 style="margin:0">Equipment Store</h2>
             </div>
             <div class="navItem">
                 <div class="search">
@@ -30,17 +45,19 @@
         </div>
         <div class="navBottom">
             <h3 class="menuItem">CRICKET BAT</h3>
-            <h3 class="menuItem">TENNIS BAT </h3>
+            <h3 class="menuItem">TENNIS BAT</h3>
             <h3 class="menuItem">BASEBALL BAT</h3>
             <h3 class="menuItem">TABLE TENNIS BAT</h3>
             <h3 class="menuItem">GOLF CLUB</h3>
         </div>
     </nav>
-    <div class="slider">       <div class="sliderWrapper">
+
+    <div class="slider">
+        <div class="sliderWrapper">
             <div class="sliderItem">
                 <img decoding="async" src="blue cri.jpeg" alt="" class="sliderImg" id="firsts">
-                <div class="sliderBg"></div>
-                <h1 class="sliderTitle">CRICKET BAT</br> NEW</br> SEASON</h1>
+                <div class="sliderBg" style="background-color: #e283ce;"></div>
+                <h1 class="sliderTitle">CRICKET BAT<br>NEW<br>SEASON</h1>
                 <h2 class="sliderPrice">Rs.1999</h2>
                 <a href="#product">
                     <button class="buyButton">BUY NOW!</button>
@@ -48,8 +65,8 @@
             </div>
             <div class="sliderItem">
                 <img decoding="async" src="blue tenn.jpg" alt="" class="sliderImg" id="jordan">
-                <div class="sliderBg"></div>
-                <h1 class="sliderTitle">TENNIS RACKET</br> NEW</br> SEASON</h1>
+                <div class="sliderBg" style="background-color: rebeccapurple;"></div>
+                <h1 class="sliderTitle">TENNIS RACKET<br>NEW<br>SEASON</h1>
                 <h2 class="sliderPrice">Rs 1149</h2>
                 <a href="#product">
                     <button class="buyButton">BUY NOW!</button>
@@ -57,8 +74,8 @@
             </div>
             <div class="sliderItem">
                 <img decoding="async" src="black base.jpg" alt="" class="sliderImg" id="thirds">
-                <div class="sliderBg"></div>
-                <h1 class="sliderTitle">BASEBALL BAT</br> NEW</br> SEASON</h1>
+                <div class="sliderBg" style="background-color: teal;"></div>
+                <h1 class="sliderTitle">BASEBALL BAT<br>NEW<br>SEASON</h1>
                 <h2 class="sliderPrice">Rs 2100</h2>
                 <a href="#product">
                     <button class="buyButton">BUY NOW!</button>
@@ -66,8 +83,8 @@
             </div>
             <div class="sliderItem">
                 <img decoding="async" src="green table.jpg" alt="" class="sliderImg" id="crater">
-                <div class="sliderBg"></div>
-                <h1 class="sliderTitle">TABLE TENNIS BAT</br> NEW</br> SEASON</h1>
+                <div class="sliderBg" style="background-color: cornflowerblue;"></div>
+                <h1 class="sliderTitle">TABLE TENNIS BAT<br>NEW<br>SEASON</h1>
                 <h2 class="sliderPrice">Rs 2999</h2>
                 <a href="#product">
                     <button class="buyButton">BUY NOW!</button>
@@ -75,8 +92,8 @@
             </div>
             <div class="sliderItem">
                 <img decoding="async" src="green golf.jpg" alt="" class="sliderImg" id="Hippe">
-                <div class="sliderBg"></div>
-                <h1 class="sliderTitle">GOLF CLUB</br> NEW</br> SEASON</h1>
+                <div class="sliderBg" style="background-color: #7c7350;"></div>
+                <h1 class="sliderTitle">GOLF CLUB<br>NEW<br>SEASON</h1>
                 <h2 class="sliderPrice">Rs 999</h2>
                 <a href="#product">
                     <button class="buyButton">BUY NOW!</button>
@@ -113,69 +130,45 @@
         <div class="productDetails">
             <h1 class="productTitle">CRICKET BAT</h1>
             <h2 class="productPrice">Rs 1999</h2>
-            <p class="productDesc">
-                The company itself is a great company to pursue the impal adipisicing of the company. Others must be assumed
-                                of pain
-                                I will open something with pain and wisdom.</p>
+            <p class="productDesc">Engineered for power and precision. Our professional-grade equipment ensures you perform at your peak, every time you step onto the field.</p>
             <div class="colors">
-                <div class="color"></div>
-                <div class="color"></div>
+                <div class="color" style="background-color: black;"></div>
+                <div class="color" style="background-color: #e283ce;"></div>
             </div>
             <button class="productButton">BUY NOW!</button>
         </div>
         <div class="payment">
-            <table>
-            <form action="add.php" method="post">
             <h1 class="payTitle">Personal Information</h1>
-            <label for="name" >Name and Surname</label>
-            <input type="text" name="name" placeholder="Enter Your Name" class="payInput" required>
-            <label for="pno">Phone Number</label>
-            <input type="text" name="pno" placeholder="+91 123456789" min="10" max="11" class="payInput" required>
-            <label for="address">Orders</label>
-            <textarea name="address" placeholder="City/village-Street name/ Door no/Highlight Place/etcc.."  rows="10" cols="50" required></textarea>
-            <label for="order">Address</label>
-            <textarea name="order" placeholder=" Enter Your Orders" class="Area" rows="10" cols="50" required></textarea>
-            <button class="payButton">Checkout!</button>
-            <span class="close">X</span>
+            <form action="add.php" method="post">
+                <label for="name">Name and Surname</label>
+                <input type="text" name="name" placeholder="Enter Your Name" class="payInput" required>
+                <label for="pno">Phone Number</label>
+                <input type="text" name="pno" placeholder="+91 123456789" class="payInput" required>
+                <label for="order">Order Details</label>
+                <textarea name="order" placeholder="Enter Orders" class="Area" rows="4" required></textarea>
+                <label for="address">Shipping Address</label>
+                <textarea name="address" placeholder="City, Street, Door No..." class="Area" rows="4" required></textarea>
+                <button class="payButton">Checkout!</button>
+                <span class="close">X</span>
             </form>
-            </table>
         </div>
     </div>
+
     <div class="gallery">
         <div class="galleryItem">
             <h1 class="galleryTitle">BASEBALL BAT</h1>
-            <img decoding="async" src="base.jpg"
-                alt="" class="galleryImg">
+            <img decoding="async" src="base.jpg" alt="" class="galleryImg">
         </div>
         <div class="galleryItem">
-            <img decoding="async" src="c.webp"
-                alt="" class="galleryImg">
+            <img decoding="async" src="c.webp" alt="" class="galleryImg">
             <h1 class="galleryTitle">CRICKET BAT</h1>
         </div>
         <div class="galleryItem">
             <h1 class="galleryTitle">GOLF CLUB</h1>
-            <img decoding="async" src="a.jpg"
-                alt="" class="galleryImg">
+            <img decoding="async" src="a.jpg" alt="" class="galleryImg">
         </div>
     </div>
-    <div class="newSeason">
-        <div class="nsItem">
-            <img decoding="async" src="ff.jpg"
-                alt="" class="nsImg">
-        </div>
-        <div class="nsItem">
-            <h3 class="nsTitleSm">NEW ARRIVALS</h3>
-            <h1 class="nsTitle">New Season</h1>
-            <h1 class="nsTitle">New Collection</h1>
-            <a href="#nav">
-                <button class="nsButton">CHOOSE YOUR STYLE</button>
-            </a>
-        </div>
-        <div class="nsItem">
-            <img decoding="async" src="fff.webp"
-                alt="" class="nsImg">
-        </div>
-    </div>
+
     <footer>
         <div class="footerLeft">
             <div class="footerMenu">
@@ -211,9 +204,6 @@
         </div>
         <div class="footerRight">
             <div class="footerRightMenu">
-                <h1 class="fMenuTitle">Thank You For Visting</h1>
-            </div>
-            <div class="footerRightMenu">
                 <h1 class="fMenuTitle">Follow Us</h1>
                 <div class="fIcons">
                     <img decoding="async" src="face.jpg" alt="" class="fIcon">
@@ -223,7 +213,7 @@
                 </div>
             </div>
             <div class="footerRightMenu">
-                <span class="copyright"></span>
+                <span class="copyright">© 2024 Nike Hub. All rights reserved.</span>
             </div>
         </div>
     </footer>

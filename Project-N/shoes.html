@@ -5,13 +5,26 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500&family=Nunito&family=Palanquin+Dark:wght@500&family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <title>Shoe Store</title>
+    <title>Shoe Store - Nike Hub</title>
 </head>
 
 <body>
+    <header class="header">
+        <div class="logo">
+            <a href="Main.html">
+                <img src="nike hub.png" alt="Nike Hub Logo">
+            </a>
+        </div>
+        <nav class="navbar">
+            <a href="hhhh.html">Admin</a>
+            <a href="About.html">About</a>
+            <a href="https://www.nike.com/in/help/#contact" target="_blank">Contact</a>
+        </nav>
+    </header>
+
     <nav id="nav">
         <div class="navTop">
             <div class="navItem">
@@ -35,12 +48,13 @@
             <h3 class="menuItem">HIPPIE</h3>
         </div>
     </nav>
+
     <div class="slider">
         <div class="sliderWrapper">
             <div class="sliderItem">
                 <img decoding="async" src="aay.jpg" alt="" class="sliderImg" id="firsts">
                 <div class="sliderBg"></div>
-                <h1 class="sliderTitle">AIR FORCE</br> NEW</br> SEASON</h1>
+                <h1 class="sliderTitle">AIR FORCE<br> NEW<br> SEASON</h1>
                 <h2 class="sliderPrice">Rs.1999</h2>
                 <a href="#product">
                     <button class="buyButton">BUY NOW!</button>
@@ -49,7 +63,7 @@
             <div class="sliderItem">
                 <img decoding="async" src="jordan3.jpg" alt="" class="sliderImg" id="jordan">
                 <div class="sliderBg"></div>
-                <h1 class="sliderTitle">AIR JORDAN</br> NEW</br> SEASON</h1>
+                <h1 class="sliderTitle">AIR JORDAN<br> NEW<br> SEASON</h1>
                 <h2 class="sliderPrice">Rs.1149</h2>
                 <a href="#product">
                     <button class="buyButton">BUY NOW!</button>
@@ -58,7 +72,7 @@
             <div class="sliderItem">
                 <img decoding="async" src="Blazzers.jpg" alt="" class="sliderImg" id="thirds">
                 <div class="sliderBg"></div>
-                <h1 class="sliderTitle">BLAZER</br> NEW</br> SEASON</h1>
+                <h1 class="sliderTitle">BLAZER<br> NEW<br> SEASON</h1>
                 <h2 class="sliderPrice">Rs 2100</h2>
                 <a href="#product">
                     <button class="buyButton">BUY NOW!</button>
@@ -67,7 +81,7 @@
             <div class="sliderItem">
                 <img decoding="async" src="Crater.jpg" alt="" class="sliderImg" id="crater">
                 <div class="sliderBg"></div>
-                <h1 class="sliderTitle">CRATER</br> NEW</br> SEASON</h1>
+                <h1 class="sliderTitle">CRATER<br> NEW<br> SEASON</h1>
                 <h2 class="sliderPrice">Rs 2999</h2>
                 <a href="#product">
                     <button class="buyButton">BUY NOW!</button>
@@ -76,7 +90,7 @@
             <div class="sliderItem">
                 <img decoding="async" src="Hippie.jpg" alt="" class="sliderImg" id="Hippe">
                 <div class="sliderBg"></div>
-                <h1 class="sliderTitle">HIPPIE</br> NEW</br> SEASON</h1>
+                <h1 class="sliderTitle">HIPPIE<br> NEW<br> SEASON</h1>
                 <h2 class="sliderPrice">Rs 999</h2>
                 <a href="#product">
                     <button class="buyButton">BUY NOW!</button>
@@ -89,7 +103,7 @@
         <div class="feature">
             <img decoding="async" src="Shipping.jpg" alt="" class="featureIcon">
             <span class="featureTitle">FREE SHIPPING</span>
-            <span class="featureDesc">Free  shipping on all orders.</span>
+            <span class="featureDesc">Free shipping on all orders.</span>
         </div>
         <div class="feature">
             <img decoding="async" class="featureIcon" src="retu.jpg" alt="">
@@ -114,9 +128,7 @@
             <h1 class="productTitle">AIR FORCE</h1>
             <h2 class="productPrice">Rs 1999</h2>
             <p class="productDesc">
-                The company itself is a great company to pursue the impal adipisicing of the company. Others must be assumed
-                                of pain
-                                I will open something with pain and wisdom.</p>
+                Iconic style meets modern comfort. The Air Force 1 continues to set the standard for street style and athletic performance.</p>
             <div class="colors">
                 <div class="color"></div>
                 <div class="color"></div>
@@ -129,24 +141,22 @@
             <button class="productButton">BUY NOW!</button>
         </div>
         <div class="payment">
-            <table>
             <form action="add.php" method="post">
-            <h1 class="payTitle">Personal Information</h1>
-            <label for="name" >Name and Surname</label>
-            <input type="text" name="name" placeholder="Enter Your Name" class="payInput" required>
-            <label for="pno">Phone Number</label>
-            <input type="text" name="pno" placeholder="+91 123456789" min="10" max="11" class="payInput" required>
-            <label for="order">Orders</label>
-            <textarea name="order" placeholder="Enter Orders" class="Area" rows="10" cols="50" required></textarea>
-            <label for="address">Address</label>
-            <textarea name="address" placeholder="City/village-Street name/ Door no/Highlight Place/etcc.." class="Area" rows="10" cols="50" required></textarea>
-            <button class="payButton">Checkout!</button>
-
-            <span class="close">X</span>
+                <h1 class="payTitle">Personal Information</h1>
+                <label for="name">Name and Surname</label>
+                <input type="text" name="name" placeholder="Enter Your Name" class="payInput" required>
+                <label for="pno">Phone Number</label>
+                <input type="text" name="pno" placeholder="+91 123456789" class="payInput" required>
+                <label for="order">Orders</label>
+                <textarea name="order" placeholder="Enter Orders" class="Area" rows="5" required></textarea>
+                <label for="address">Address</label>
+                <textarea name="address" placeholder="City/village-Street name/ Door no/Highlight Place/etcc.." class="Area" rows="5" required></textarea>
+                <button class="payButton">Checkout!</button>
+                <span class="close">X</span>
             </form>
-            </table>
         </div>
     </div>
+
     <div class="gallery">
         <div class="galleryItem">
             <h1 class="galleryTitle">Be Yourself!</h1>
@@ -155,7 +165,7 @@
         <div class="galleryItem">
             <img decoding="async" src="https://images.pexels.com/photos/2982100/pexels-photo-2982100.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
                 alt="" class="galleryImg">
-            <h1 class="galleryTitle">This is the First Day of Your New Life</h1>
+            <h1 class="galleryTitle">First Day of Your New Life</h1>
         </div>
         <div class="galleryItem">
             <h1 class="galleryTitle">Just Do it!</h1>
@@ -163,10 +173,10 @@
                 alt="" class="galleryImg">
         </div>
     </div>
+
     <div class="newSeason">
         <div class="nsItem">
-            <img decoding="async" src="ff.jpg"
-                alt="" class="nsImg">
+            <img decoding="async" src="ff.jpg" alt="" class="nsImg">
         </div>
         <div class="nsItem">
             <h3 class="nsTitleSm">NEW ARRIVALS</h3>
@@ -177,10 +187,10 @@
             </a>
         </div>
         <div class="nsItem">
-            <img decoding="async" src="fff.webp"
-                alt="" class="nsImg">
+            <img decoding="async" src="fff.webp" alt="" class="nsImg">
         </div>
     </div>
+
     <footer>
         <div class="footerLeft">
             <div class="footerMenu">
@@ -216,9 +226,6 @@
         </div>
         <div class="footerRight">
             <div class="footerRightMenu">
-                <h1 class="fMenuTitle">Thank You For Visting</h1>
-            </div>
-            <div class="footerRightMenu">
                 <h1 class="fMenuTitle">Follow Us</h1>
                 <div class="fIcons">
                     <img decoding="async" src="face.jpg" alt="" class="fIcon">
@@ -228,7 +235,7 @@
                 </div>
             </div>
             <div class="footerRightMenu">
-                <span class="copyright"></span>
+                <span class="copyright">&copy; 2025 Nike Hub</span>
             </div>
         </div>
     </footer>

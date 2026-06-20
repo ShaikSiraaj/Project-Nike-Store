@@ -3,26 +3,31 @@
 <head>  
   <meta charset="UTF-8">  
   <meta name="viewport" content="width=device-width, initial-scale=1.0">  
-  <title>About Nike</title>  
-  <link rel="stylesheet" href="sty.css">  
+  <title>About - Nike Hub</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
 </head>  
 <body> 
 
-  <header>  
-   <nav>  
-    <ul>  
-      <li><a href="#">Home</a></li>  
-      <li><a href="#">Shop</a></li>  
-      <li><a href="#">About</a></li>  
-      <li><a href="#">Contact</a></li>  
-    </ul>  
-   </nav>  
-  </header>  
+  <header class="header">
+    <div class="logo">
+        <a href="Main.html">
+            <img src="nike hub.png" alt="Nike Hub Logo">
+        </a>
+    </div>
+    <nav class="navbar">
+        <a href="Main.html">Home</a>
+        <a href="hhhh.html">Admin</a>
+        <a href="About.html">About</a>
+        <a href="https://www.nike.com/in/help/#contact" target="_blank">Contact</a>
+    </nav>
+  </header>
+
   <main>  
    <section class="hero">  
     <h1>Welcome to Nike</h1>  
     <p>Empowering athletes and inspiring innovation since 1964.</p>  
-    <button>Learn More</button>  
+    <button class="nsButton" style="color: black; border-color: black;">Learn More</button>
    </section>  
    <section class="about">  
     <h2>Our Story</h2>  
@@ -41,17 +46,17 @@
     <h2>Meet Our Team</h2>  
     <div class="team-members">  
       <div class="team-member">  
-       <img src="team-member-1.jpg" alt="Team Member 1">  
+       <img src="face.jpg" alt="Team Member 1">
        <h3>John Doe</h3>  
        <p>CEO</p>  
       </div>  
       <div class="team-member">  
-       <img src="team-member-2.jpg" alt="Team Member 2">  
+       <img src="face.jpg" alt="Team Member 2">
        <h3>Jane Smith</h3>  
        <p>CMO</p>  
       </div>  
       <div class="team-member">  
-       <img src="team-member-3.jpg" alt="Team Member 3">  
+       <img src="face.jpg" alt="Team Member 3">
        <h3>Bob Johnson</h3>  
        <p>CTO</p>  
       </div>  
@@ -59,11 +64,19 @@
    </section>  
   </main>  
   <footer>  
-   <p class="copyright">&copy; 2025 Nike, Inc. All rights reserved.</p>
+    <div class="footerLeft">
+        <div class="footerMenu">
+            <h1 class="fMenuTitle">About Us</h1>
+            <ul class="fList">
+                <li class="fListItem">Company</li>
+                <li class="fListItem">Contact</li>
+                <li class="fListItem">Careers</li>
+            </ul>
+        </div>
+    </div>
+    <div class="footerRight">
+        <span class="copyright">&copy; 2025 Nike Hub. All rights reserved.</span>
+    </div>
   </footer>  
 </body>  
 </html>
-
-
-
-
